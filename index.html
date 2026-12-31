@@ -2,43 +2,339 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>RockinReelZ Repository</title>
-    <style>
-        body {
-            background: #101010;
-            color: white;
-            font-family: Arial, sans-serif;
-            text-align: center;
-            padding: 40px;
-        }
-        h1 {
-            color: #D4AF37;
-            font-size: 48px;
-        }
-        p {
-            color: #cccccc;
-        }
-        .status {
-            background: #202020;
-            padding: 25px;
-            border-radius: 12px;
-            max-width: 600px;
-            margin: 30px auto;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RockinReelZ | Entertainment Your Way</title>
+
+<style>
+:root {
+    --orange: #F47321;
+    --green: #005030;
+    --dark: #101713;
+    --white: #FFFFFF;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    background: var(--dark);
+    color: var(--white);
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #090e0b;
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 3px solid var(--green);
+}
+
+.logo {
+    color: var(--orange);
+    font-size: 30px;
+    font-weight: 900;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover { color: var(--orange); }
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 6%;
+    background: linear-gradient(
+        110deg, #080f0b, #005030, #183d2a
+    );
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 76px);
+    margin: 15px 0;
+    line-height: 1.05;
+}
+
+.hero span { color: var(--orange); }
+
+.hero p {
+    color: #dddddd;
+    font-size: 19px;
+    max-width: 600px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--orange);
+    color: #101713;
+    padding: 14px 24px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.secondary {
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+}
+
+section { padding: 30px 5%; }
+
+h2 {
+    border-left: 5px solid var(--orange);
+    padding-left: 12px;
+}
+
+.cards {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding: 12px 0 22px;
+}
+
+.card {
+    flex: 0 0 210px;
+    min-height: 125px;
+    padding: 20px;
+    border-radius: 12px;
+    background: #192b22;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid #ffffff18;
+    transition: transform .2s, border-color .2s;
+}
+
+.card:hover, .card:focus-visible {
+    transform: translateY(-4px);
+    border-color: var(--orange);
+}
+
+.card strong { font-size: 22px; }
+
+.card small {
+    color: #dddddd;
+    margin-top: 10px;
+}
+
+.note {
+    color: #bbbbbb;
+    line-height: 1.6;
+}
+
+.download {
+    background: #192b22;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: #090e0b;
+    color: #aaaaaa;
+    border-top: 3px solid var(--green);
+}
+
+a:focus-visible {
+    outline: 3px solid var(--orange);
+    outline-offset: 3px;
+}
+</style>
 </head>
+
 <body>
-    <h1>RockinReelZ</h1>
-    <p>Your Movies. Your Rules. Your ReelZ.</p>
 
-    <div class="status">
-        <h2>Official Software Repository</h2>
-        <p>RockinReelZ v0.2.0</p>
-        <p>Repository installation coming soon.</p>
+<header>
+    <div class="logo">RockinReelZ</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#collections">Movies & TV</a>
+        <a href="#live">Live TV</a>
+        <a href="#sports">Sports</a>
+        <a href="#streaming">Streaming</a>
+        <a href="#library">My Library</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <div style="color:#F47321;letter-spacing:3px;">
+        INDEPENDENT ENTERTAINMENT
     </div>
+    <h1>Your Movies.<br>Your Rules.<br>
+        <span>Your ReelZ.</span>
+    </h1>
+    <p>One destination for live television, sports,
+       streaming services and your personal media.</p>
+    <div class="buttons">
+        <a class="btn" href="#live">Explore Live TV</a>
+        <a class="btn secondary" href="#library">My Library</a>
+    </div>
+</div>
 
+<section id="live">
+    <h2>Live TV</h2>
+    <div class="cards">
+        <a class="card" href="https://www.samsungtvplus.com/">
+            <strong>Samsung TV Plus</strong>
+            <small>Free live television</small>
+        </a>
+        <a class="card" href="https://pluto.tv/">
+            <strong>Pluto TV</strong>
+            <small>Free channels</small>
+        </a>
+        <a class="card" href="https://tubitv.com/">
+            <strong>Tubi</strong>
+            <small>Free entertainment</small>
+        </a>
+        <a class="card" href="https://therokuchannel.roku.com/">
+            <strong>The Roku Channel</strong>
+            <small>Free and premium content</small>
+        </a>
+    </div>
+</section>
+
+<section id="sports">
+    <h2>Sports Central</h2>
+    <div class="cards">
+        <a class="card" style="background:#8b1616;"
+           href="https://www.espn.com/watch/">
+            <strong>ESPN</strong>
+            <small>Sports and live events</small>
+        </a>
+        <a class="card" style="background:#15365e;"
+           href="https://www.foxsports.com/">
+            <strong>FOX Sports</strong>
+            <small>Games and highlights</small>
+        </a>
+        <a class="card" href="https://www.nfl.com/">
+            <strong>NFL</strong>
+            <small>Football central</small>
+        </a>
+        <a class="card" href="https://www.nba.com/">
+            <strong>NBA</strong>
+            <small>Basketball central</small>
+        </a>
+    </div>
+</section>
+
+<section id="streaming">
+    <h2>Streaming Hub</h2>
+    <div class="cards">
+        <a class="card" href="https://www.hulu.com/">
+            <strong>Hulu</strong>
+        </a>
+        <a class="card" href="https://www.paramountplus.com/">
+            <strong>Paramount+</strong>
+        </a>
+        <a class="card" href="https://www.hbomax.com/">
+            <strong>HBO Max</strong>
+        </a>
+        <a class="card" href="https://www.disneyplus.com/">
+            <strong>Disney+</strong>
+        </a>
+        <a class="card" href="https://watch.hgtv.com/">
+            <strong>HGTV</strong>
+        </a>
+        <a class="card" href="https://www.discoveryplus.com/">
+            <strong>Discovery+</strong>
+        </a>
+        <a class="card" href="https://www.netflix.com/">
+            <strong>Netflix</strong>
+        </a>
+        <a class="card" href="https://www.primevideo.com/">
+            <strong>Prime Video</strong>
+        </a>
+    </div>
+    <p class="note">
+        Services open their own websites.
+        Subscriptions and provider authentication may be required.
+    </p>
+</section>
+
+<section id="collections">
+    <h2>Explore Collections</h2>
+    <div class="cards">
+        <div class="card"><strong>Movies</strong></div>
+        <div class="card"><strong>TV Shows</strong></div>
+        <div class="card"><strong>Black Cinema</strong></div>
+        <div class="card"><strong>90s Classics</strong></div>
+        <div class="card"><strong>Comedy</strong></div>
+        <div class="card"><strong>Horror</strong></div>
+        <div class="card"><strong>Childhood Cartoons</strong></div>
+        <div class="card"><strong>Christmas Movies</strong></div>
+        <div class="card"><strong>My Cartridges</strong></div>
+    </div>
+    <p class="note">
+        Personal collections are available in the Kodi add-on.
+        Browser library integration is planned.
+    </p>
+</section>
+
+<section id="library">
+    <h2>My Library</h2>
+    <div class="download">
+        <h3>Your Personal Entertainment Server</h3>
+        <p>Future private Jellyfin integration for your
+           movies, television shows and home videos.</p>
+        <p class="note">Server connection not configured.</p>
+    </div>
+</section>
+
+<section id="downloads">
+    <h2>RockinReelZ Downloads</h2>
+    <div class="download">
+        <h3>RockinReelZ v0.3.0</h3>
+        <p>Live TV integration and personal media playback
+           for Kodi.</p>
+        <div class="buttons">
+            <a class="btn"
+            href="repository.rockinreelz/repository.rockinreelz-0.1.0.zip">
+                Download Repository
+            </a>
+            <a class="btn secondary"
+            href="plugin.video.rockinreelz/plugin.video.rockinreelz-0.3.0.zip">
+                Download Add-on
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="logo">RockinReelZ</div>
+    <p>Your Movies. Your Rules. Your ReelZ.</p>
     <p>Independent Personal Entertainment System</p>
+    <p>Web v0.1 | Kodi v0.3.0</p>
+    <small>Not affiliated with the listed streaming providers.</small>
+</footer>
+
 </body>
 </html>
